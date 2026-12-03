@@ -1,0 +1,6 @@
+{
+  "name": "Pinnacle Peak Events",
+  "description": "Pinnacle Peak Events is an event service and logistics company in Effurun, Delta State, delivering event planning, marquee and furniture rentals, lighting, and décor with quality and professionalism.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

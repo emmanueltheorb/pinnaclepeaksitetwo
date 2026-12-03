@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #07b2f4;
+  --secondary-color: #5964fd;
+  --tertiary-color: #d7bdda;
+  --primary-color-dark: #0452a4;
+  --secondary-color-dark: #020a57;
+  --deep-color: #010719;
+  --bg-light: #f4f7fb;
+  --text: #0f172a;
+  --text-light: #5c6473;
+  --text-dark: #201f23;
+}
+
+@layer base {
+  html {
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text);
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
