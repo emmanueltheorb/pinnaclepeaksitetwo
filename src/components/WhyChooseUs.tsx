@@ -1,11 +1,7 @@
 import {ArrowRight} from 'lucide-react';
-import {WHY_CHOOSE_US} from '../data/pinnacleData';
+import {BOOKING_FORM_URL, WHY_CHOOSE_US} from '../data/pinnacleData';
 
-interface WhyChooseUsProps {
-  onBookClick: () => void;
-}
-
-export function WhyChooseUs({onBookClick}: WhyChooseUsProps) {
+export function WhyChooseUs() {
   return (
     <section id="why-choose-us" className="bg-[#010719] text-white py-20 md:py-28">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
@@ -21,14 +17,15 @@ export function WhyChooseUs({onBookClick}: WhyChooseUsProps) {
             <p className="text-base text-slate-300 leading-relaxed mb-8 max-w-md">
               We combine well-maintained event essentials with disciplined logistics and on-site management so every celebration or corporate gathering unfolds without friction.
             </p>
-            <button
-              type="button"
-              onClick={onBookClick}
+            <a
+              href={BOOKING_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-[#010719] bg-[#07b2f4] hover:bg-[#38c4fa] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               <span>Book Your Space Today</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
-            </button>
+            </a>
           </div>
 
           {/* Right 7-Pillar Editorial Grid */}

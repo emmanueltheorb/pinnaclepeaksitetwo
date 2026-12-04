@@ -76,7 +76,12 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#booking" className="hover:text-[#07b2f4] transition-colors">
+                <a
+                  href={BOOKING_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#07b2f4] transition-colors"
+                >
                   Book Your Space
                 </a>
               </li>

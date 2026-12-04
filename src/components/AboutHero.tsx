@@ -1,12 +1,8 @@
 import {ArrowRight} from 'lucide-react';
-import {ABOUT_CONTENT} from '../data/pinnacleData';
+import {ABOUT_CONTENT, BOOKING_FORM_URL} from '../data/pinnacleData';
 import {SafeImage} from './SafeImage';
 
-interface AboutHeroProps {
-  onBookClick: () => void;
-}
-
-export function AboutHero({onBookClick}: AboutHeroProps) {
+export function AboutHero() {
   return (
     <section id="about" className="pt-10 pb-16 md:pt-14 md:pb-24">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
@@ -25,14 +21,15 @@ export function AboutHero({onBookClick}: AboutHeroProps) {
               </p>
 
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4">
-                <button
-                  type="button"
-                  onClick={onBookClick}
+                <a
+                  href={BOOKING_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#07b2f4]"
                 >
                   <span>Book Your Space Today</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                </button>
+                </a>
                 <a
                   href="#services"
                   className="inline-flex items-center px-4 py-3 text-sm font-semibold text-[#020a57] hover:text-[#0452a4] underline underline-offset-4 decoration-[#07b2f4] decoration-2 transition-colors duration-150 whitespace-nowrap shrink-0"

@@ -1,9 +1,6 @@
 import {useState} from 'react';
 import {Menu, X} from 'lucide-react';
-
-interface NavbarProps {
-  onBookClick: () => void;
-}
+import {BOOKING_FORM_URL} from '../data/pinnacleData';
 
 const NAV_LINKS = [
   {label: 'About Us', href: '#about'},
@@ -12,16 +9,11 @@ const NAV_LINKS = [
   {label: 'Why Choose Us', href: '#why-choose-us'},
 ];
 
-export function Navbar({onBookClick}: NavbarProps) {
+export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const handleLinkClick = () => {
     setMobileOpen(false);
-  };
-
-  const handleBookAction = () => {
-    setMobileOpen(false);
-    onBookClick();
   };
 
   return (
@@ -51,13 +43,14 @@ export function Navbar({onBookClick}: NavbarProps) {
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">
-          <button
-            type="button"
-            onClick={handleBookAction}
+          <a
+            href={BOOKING_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden md:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#07b2f4]"
           >
             Book Your Space
-          </button>
+          </a>
 
           <button
             type="button"
@@ -90,13 +83,15 @@ export function Navbar({onBookClick}: NavbarProps) {
             ))}
           </nav>
           <div className="pt-3">
-            <button
-              type="button"
-              onClick={handleBookAction}
-              className="w-full py-3 px-5 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap cursor-pointer"
+            <a
+              href={BOOKING_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={handleLinkClick}
+              className="block text-center w-full py-3 px-5 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap cursor-pointer"
             >
               Book Your Space
-            </button>
+            </a>
           </div>
         </div>
       )}

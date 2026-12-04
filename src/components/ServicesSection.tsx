@@ -1,13 +1,9 @@
 import {useState} from 'react';
 import {ArrowUpRight, Check, X} from 'lucide-react';
-import {SERVICES_LIST, type ServiceItem} from '../data/pinnacleData';
+import {BOOKING_FORM_URL, SERVICES_LIST, type ServiceItem} from '../data/pinnacleData';
 import {SafeImage} from './SafeImage';
 
-interface ServicesSectionProps {
-  onSelectServiceForBooking: (serviceTitle: string) => void;
-}
-
-export function ServicesSection({onSelectServiceForBooking}: ServicesSectionProps) {
+export function ServicesSection() {
   const [activeService, setActiveService] = useState<ServiceItem | null>(null);
 
   return (
@@ -125,17 +121,15 @@ export function ServicesSection({onSelectServiceForBooking}: ServicesSectionProp
                 >
                   Close
                 </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    const title = activeService.title;
-                    setActiveService(null);
-                    onSelectServiceForBooking(title);
-                  }}
+                <a
+                  href={BOOKING_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setActiveService(null)}
                   className="px-5 py-2.5 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors whitespace-nowrap cursor-pointer"
                 >
                   Request This Service
-                </button>
+                </a>
               </div>
             </div>
           </div>
