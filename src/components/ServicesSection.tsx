@@ -74,10 +74,10 @@ export function ServicesSection() {
           onClick={() => setActiveService(null)}
         >
           <div
-            className="w-full max-w-xl bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-xl"
+            className="w-full max-w-lg max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 shadow-xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="relative aspect-[16/9] bg-slate-100">
+            <div className="relative h-48 sm:h-52 bg-slate-100 overflow-hidden rounded-t-2xl">
               <SafeImage
                 src={activeService.image}
                 alt={activeService.alt}
@@ -92,20 +92,20 @@ export function ServicesSection() {
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <div className="p-6 sm:p-8">
-              <p className="text-sm font-semibold text-[#0452a4] mb-1.5">
+            <div className="p-5 sm:p-6">
+              <p className="text-sm font-semibold text-[#0452a4] mb-1">
                 Service {activeService.index}
               </p>
               <h3
                 id="service-modal-title"
-                className="text-xl sm:text-2xl font-bold text-[#010719] mb-3"
+                className="text-xl font-bold text-[#010719] mb-2.5"
               >
                 {activeService.title}
               </h3>
-              <p className="text-sm sm:text-base text-[#5c6473] leading-relaxed mb-5">
+              <p className="text-sm text-[#5c6473] leading-relaxed mb-4">
                 {activeService.description}
               </p>
-              <ul className="space-y-2 mb-7">
+              <ul className="space-y-1.5 mb-5">
                 {activeService.highlights.map((point) => (
                   <li key={point} className="flex items-center gap-2.5 text-sm text-[#0f172a]">
                     <Check className="w-4 h-4 text-[#07b2f4] shrink-0" aria-hidden="true" />
