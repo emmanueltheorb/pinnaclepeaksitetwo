@@ -1,6 +1,6 @@
 import {useState} from 'react';
 import {Menu, X} from 'lucide-react';
-import {BOOKING_FORM_URL} from '../data/pinnacleData';
+import { Link } from 'react-router-dom';
 
 const NAV_LINKS = [
   {label: 'About Us', href: '#about'},
@@ -43,14 +43,12 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">
-          <a
-            href={BOOKING_FORM_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden md:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#07b2f4]"
+          <Link
+          to='/booking'
+          className='hidden md:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#07b2f4]'
           >
             Book Your Space
-          </a>
+          </Link>
 
           <button
             type="button"
@@ -83,7 +81,7 @@ export function Navbar() {
             ))}
           </nav>
           <div className="pt-3">
-            <a
+            {/* <a
               href={BOOKING_FORM_URL}
               target="_blank"
               rel="noopener noreferrer"
@@ -91,7 +89,14 @@ export function Navbar() {
               className="block text-center w-full py-3 px-5 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap cursor-pointer"
             >
               Book Your Space
-            </a>
+            </a> */}
+            <Link
+            to='/booking'
+            onClick={handleLinkClick}
+            className='block text-center w-full py-3 px-5 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap cursor-pointer'
+            >
+              Book Your Space
+            </Link>
           </div>
         </div>
       )}

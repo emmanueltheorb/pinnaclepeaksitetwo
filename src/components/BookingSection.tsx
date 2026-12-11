@@ -1,5 +1,6 @@
 import {ExternalLink, MapPin} from 'lucide-react';
-import {BOOKING_FORM_URL, COMPANY_ADDRESS} from '../data/pinnacleData';
+import {COMPANY_ADDRESS} from '../data/pinnacleData';
+import { Link } from 'react-router-dom';
 
 export function BookingSection() {
   return (
@@ -26,15 +27,13 @@ export function BookingSection() {
               <p className="text-sm text-[#5c6473] leading-relaxed mb-4">
                 Submit your event details directly through the Pinnacle Peak Events reservation form for priority scheduling.
               </p>
-              <a
-                href={BOOKING_FORM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#07b2f4]"
+              <Link
+              to='/booking'
+              className='inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#07b2f4]'
               >
                 <span>Open Official Booking Form</span>
                 <ExternalLink className="w-4 h-4" aria-hidden="true" />
-              </a>
+              </Link>
             </div>
 
             <div className="pt-5 border-t border-slate-100 flex items-start gap-3">

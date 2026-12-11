@@ -1,6 +1,7 @@
-import {ArrowRight} from 'lucide-react';
-import {ABOUT_CONTENT, BOOKING_FORM_URL} from '../data/pinnacleData';
-import {SafeImage} from './SafeImage';
+import { ArrowRight } from "lucide-react";
+import { ABOUT_CONTENT, BOOKING_FORM_URL } from "../data/pinnacleData";
+import { SafeImage } from "./SafeImage";
+import { Link } from "react-router-dom";
 
 export function AboutHero() {
   return (
@@ -21,7 +22,7 @@ export function AboutHero() {
               </p>
 
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4">
-                <a
+                {/* <a
                   href={BOOKING_FORM_URL}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -29,7 +30,16 @@ export function AboutHero() {
                 >
                   <span>Book Your Space Today</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                </a>
+                </a> */}
+
+                <Link
+                  to="/booking"
+                  className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-[#020a57] hover:bg-[#0452a4] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#07b2f4]"
+                >
+                  <span>Book Your Space Today</span>
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
+
                 <a
                   href="#services"
                   className="inline-flex items-center px-4 py-3 text-sm font-semibold text-[#020a57] hover:text-[#0452a4] underline underline-offset-4 decoration-[#07b2f4] decoration-2 transition-colors duration-150 whitespace-nowrap shrink-0"
