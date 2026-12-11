@@ -1,10 +1,10 @@
 import {ExternalLink, Facebook, Instagram, MapPin} from 'lucide-react';
 import {
-  BOOKING_FORM_URL,
   COMPANY_ADDRESS,
   SERVICES_LIST,
   SOCIAL_LINKS,
 } from '../data/pinnacleData';
+import { Link } from 'react-router-dom';
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -76,14 +76,12 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a
-                  href={BOOKING_FORM_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#07b2f4] transition-colors"
+                <Link
+                to="/booking"
+                className="hover:text-[#07b2f4] transition-colors"
                 >
                   Book Your Space
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -116,7 +114,7 @@ export function Footer() {
               <MapPin className="w-4 h-4 text-[#07b2f4] shrink-0 mt-1" aria-hidden="true" />
               <address className="not-italic">{COMPANY_ADDRESS}</address>
             </div>
-            <a
+            {/* <a
               href={BOOKING_FORM_URL}
               target="_blank"
               rel="noopener noreferrer"
@@ -124,7 +122,15 @@ export function Footer() {
             >
               <span>Book Your Space Today</span>
               <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-            </a>
+            </a> */}
+
+            <Link
+            to="/booking"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-[#07b2f4] hover:text-[#38c4fa] transition-colors"
+            >
+              <span>Book Your Space Today</span>
+              <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
           </div>
         </div>
 

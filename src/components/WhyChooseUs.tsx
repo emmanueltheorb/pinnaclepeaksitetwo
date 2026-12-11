@@ -1,5 +1,6 @@
 import {ArrowRight} from 'lucide-react';
-import {BOOKING_FORM_URL, WHY_CHOOSE_US} from '../data/pinnacleData';
+import {WHY_CHOOSE_US} from '../data/pinnacleData';
+import { Link } from 'react-router-dom';
 
 export function WhyChooseUs() {
   return (
@@ -17,15 +18,13 @@ export function WhyChooseUs() {
             <p className="text-base text-slate-300 leading-relaxed mb-8 max-w-md">
               We combine well-maintained event essentials with disciplined logistics and on-site management so every celebration or corporate gathering unfolds without friction.
             </p>
-            <a
-              href={BOOKING_FORM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+            to="/booking"
               className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-[#010719] bg-[#07b2f4] hover:bg-[#38c4fa] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               <span>Book Your Space Today</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
-            </a>
+            </Link>
           </div>
 
           {/* Right 7-Pillar Editorial Grid */}
